@@ -220,7 +220,7 @@ jobs:
       - name: Collect the assets
         # Every platform's artifact merged into one folder, as release-* is the
         # only naming pattern the build matrix shares.
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           pattern: release-*
           merge-multiple: true
